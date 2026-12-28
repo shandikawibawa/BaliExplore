@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+documents/.baliexplore_index_cache.json
+documents/.baliexplore_cache_*.tmp
+eval_results.json
+.DS_Store
+Thumbs.db

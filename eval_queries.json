@@ -1,0 +1,74 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "upacara ngaben pitra yadnya penyucian roh",
+    "category": "Adat dan Tradisi Bali",
+    "relevant_docs": ["DOC-03"]
+  },
+  {
+    "query_id": "Q02",
+    "query": "hari raya nyepi catur brata penyepian",
+    "category": "Adat dan Tradisi Bali",
+    "relevant_docs": ["DOC-02"]
+  },
+  {
+    "query_id": "Q03",
+    "query": "tradisi balapan kerbau mekepung jembrana",
+    "category": "Adat dan Tradisi Bali",
+    "relevant_docs": ["DOC-04"]
+  },
+  {
+    "query_id": "Q04",
+    "query": "sistem irigasi subak tri hita karana",
+    "category": "Sejarah dan Arsitektur",
+    "relevant_docs": ["DOC-09"]
+  },
+  {
+    "query_id": "Q05",
+    "query": "tata ruang arsitektur tradisional bali",
+    "category": "Sejarah dan Arsitektur",
+    "relevant_docs": ["DOC-10", "DOC-12"]
+  },
+  {
+    "query_id": "Q06",
+    "query": "pura besakih lereng gunung agung",
+    "category": "Sejarah dan Arsitektur",
+    "relevant_docs": ["DOC-11"]
+  },
+  {
+    "query_id": "Q07",
+    "query": "kain tenun ikat tradisional bali",
+    "category": "Pakaian dan Kerajinan",
+    "relevant_docs": ["DOC-13", "DOC-14"]
+  },
+  {
+    "query_id": "Q08",
+    "query": "kerajinan emas perak desa celuk gianyar",
+    "category": "Pakaian dan Kerajinan",
+    "relevant_docs": ["DOC-16"]
+  },
+  {
+    "query_id": "Q09",
+    "query": "naskah lontar kuno pengobatan tradisional",
+    "category": "Sastra dan Pengetahuan Lokal",
+    "relevant_docs": ["DOC-17", "DOC-18"]
+  },
+  {
+    "query_id": "Q10",
+    "query": "kalender saka pawukon wariga bali",
+    "category": "Sastra dan Pengetahuan Lokal",
+    "relevant_docs": ["DOC-19", "DOC-02"]
+  },
+  {
+    "query_id": "Q11",
+    "query": "tari pertunjukan tradisional bali",
+    "category": "Seni dan Budaya",
+    "relevant_docs": ["DOC-01", "DOC-05", "DOC-08"]
+  },
+  {
+    "query_id": "Q12",
+    "query": "epik ramayana seni sastra bali",
+    "category": "Sastra dan Pengetahuan Lokal",
+    "relevant_docs": ["DOC-05", "DOC-20"]
+  }
+]
